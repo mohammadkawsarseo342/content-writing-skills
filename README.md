@@ -32,6 +32,9 @@ This repo is the 10 skills from the Facebook post
 
 ## How to use
 
+New here? Read `examples/medspa-service-page-example.md`
+once to see the full workflow before starting.
+
 ### 1. Copy the business info template
 
 For each client, copy `templates/business.json` to
@@ -87,7 +90,15 @@ the same way as any other skill.
 content-writing-skills/
   README.md
   LICENSE
-  templates/business.json   Fill in once per client
+  examples/
+    medspa-service-page-example.md   Full worked example
+  templates/
+    business.json          Fill in once per client
+    business-example.json  Sample, filled in — copy the format
+    content-brief.md       Brief template for one piece
+    headline-formulas.md   Headlines for local services
+    meta-title-description.md   Title and meta formulas
+    social-caption.md      Caption structures, fill in blanks
   skills/
     01-topic-research/SKILL.md
     02-content-outlining/SKILL.md
@@ -100,6 +111,46 @@ content-writing-skills/
     09-repurposing-content/SKILL.md
     10-content-strategy-support/SKILL.md
 ```
+
+## FAQ
+
+**Will AI-written content rank on Google?**
+AI alone, no. Pages drafted by AI and published unchecked
+tend to be generic, and generic does not compete. What
+can compete is helpful, original content: AI for research,
+outlines and first drafts, then a human adds real
+experience, real facts and careful editing. That is the
+workflow these skills teach. No one can guarantee a
+ranking, and you should not trust anyone who does.
+
+**Do I need Claude Code?**
+No. Claude Code is one option. You can also paste a skill
+into a Claude.ai Project, or copy a skill folder into
+Muse custom skills — see the install options above.
+The skills are plain text instructions; they work
+wherever Claude can read them.
+
+**Can I use these for clients?**
+Yes. The pack is MIT licensed, so you can use it for your
+own business or for client work, and adapt it as you like.
+See `LICENSE`.
+
+**What if I don't know the business facts?**
+Leave the field empty in `business.json`, mark the gap
+`[NEEDS]` in the brief, and ask the client. Never invent
+a price, an hour, a service or a city to fill a gap — one
+invented fact on a live page costs more trust than a
+missing paragraph. `templates/business-example.json`
+shows how a filled file looks.
+
+**How long does one piece of content take?**
+It depends on the research and the editing, not the
+drafting. Claude can draft a page in minutes; collecting
+real facts, adding the human layer and fact-checking
+every claim is the slow part, and it is also the part
+that makes the content worth publishing. These skills
+speed up the drafting. They do not speed up honesty, and
+they are not meant to.
 
 ## Licence
 
